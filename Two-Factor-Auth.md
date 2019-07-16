@@ -2,11 +2,11 @@ Ring allows users to turn on Two-Factor Auth (2fa) for additional security.  Wit
 
 #### If you have `homebridge-ring` installed globally
 
-* Simply run `ring-auth` from a terminal.  It should be available globally via your npm bin directory.
+* Simply run `ring-auth-cli` from a terminal.  It should be available globally via your npm bin directory.
 
 #### If you _do not_ have `homebridge-ring` installed globally
 
 * `npm i -g npx` - this install `npx` which is useful for running node packages without permanently installing them
-* `npx -p ring-client-api ring-auth`
+* `npx -p ring-client-api ring-auth-cli`
 
 After entering your information, you will see a `refreshToken` in the output.  Copy the token and open up your config file for homebridge or whatever platform is using `ring-client-api`.  Remove your `email` and `password` values as these will no longer be used, and add `"refreshToken": "TOKEN FROM COMMAND ABOVE"`.  Restart your home automation app (homebridge, etc.) and Ring should authenticate successfully.
