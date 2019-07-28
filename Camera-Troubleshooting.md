@@ -2,14 +2,15 @@
 
 Live streams in the `homebridge-ring` plugin work out of the box for most users, but sometimes require some troubleshooting.  They _do not_ require any additional configuration beyond what is required to use the plugin in general.  The requests and data for the live streams flow through many network devices along their path to screen so problems can pop up anywhere along the way.  If you are having issues with your live streams, please follow these steps.  You can try live streaming after each step to see if your issue has been fixed.
 
-1.  Make sure you are on the latest version of the `homebridge-ring` plugin
-2.  Restart the following devices
+1. Make sure you are on the latest version of the `homebridge-ring` plugin
+2. Verify that your Ring subscription is active.  The live feeds go through the Ring servers and require an active subscription to function.
+3. Restart the following devices
     *  Your phone/tablet/mac that you are trying to view the live stream on
     * Your hombridge server (raspberry pi or whatever you are running it on)
     * Your HomeKit hub.  This is an Apple TV, iPad or HomePod that your HomeKit data passes through to get from your network to the cloud.
-3.  Ensure that your homebridge server and your HomeKit hub are on the same network.  
-4.  Remove the camera from HomeKit via the Home app, then add it back.  If you don't see the camera as an option to add back, follow the [steps below](https://github.com/dgreif/ring/wiki/Camera-Troubleshooting#cannot-add-camera-from-home).
-5.  [Check your logs in homebridge](https://github.com/dgreif/ring/wiki/Camera-Troubleshooting#check-your-logs-in-homebridge)
+4. Ensure that your homebridge server and your HomeKit hub are on the same network.  
+5. Remove the camera from HomeKit via the Home app, then add it back.  If you don't see the camera as an option to add back, follow the [steps below](https://github.com/dgreif/ring/wiki/Camera-Troubleshooting#cannot-add-camera-from-home).
+6.  [Check your logs in homebridge](https://github.com/dgreif/ring/wiki/Camera-Troubleshooting#check-your-logs-in-homebridge)
 
 If you are still unable to use live streams after these steps, it is most likely an issue with your network or with your ISP.  Unfortunately these issues are beyond the scope of this plugin and I probably will not be able to help you.  Please note, reinstalling homebridge/hoobs will most likely _not_ fix any issues with this plugin.  It's a drastic move and will probably just be a waste of your time.
 
