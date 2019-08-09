@@ -29,6 +29,8 @@ If you do not see `Preparing Live Stream` logged at all, then HomeKit/homebridge
 
 If you see `Failed to retrieve public ip address`, then your IP address is not externally discoverable with any of the methods that we currently use to get your external IP address.  This is likely something odd that your ISP is doing and not an issue that we can fix with the plugin.
 
+If you see `Waiting for stream data` followed by `Stopped Live Stream`, it is a network issue.  Your router is not allowing the ring plugin to open the ports that it needs for stream data to flow in.  Check your router to see if it has UPnP or NAT-PMP features that you can enable.
+
 ## Cannot add Camera from Home
 
 If you remove a camera from HomeKit for some reason (such as live stream troubleshooting), sometimes it will not show up again in the "Add Device" flow in the Home app.  If this happens, follow these steps:
