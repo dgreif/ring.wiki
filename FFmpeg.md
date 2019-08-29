@@ -72,7 +72,7 @@ sudo make install
 ```
 
 ### MacOS
-I have not confirmed that these commands work, pulled from https://stackoverflow.com/questions/55092608/enabling-libfdk-aac-in-ffmpeg-installed-with-homebrew
+From https://stackoverflow.com/questions/55092608/enabling-libfdk-aac-in-ffmpeg-installed-with-homebrew
 
 ```
 brew tap varenc/ffmpeg
