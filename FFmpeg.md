@@ -75,8 +75,8 @@ sudo make install
 From https://stackoverflow.com/questions/55092608/enabling-libfdk-aac-in-ffmpeg-installed-with-homebrew
 
 ```
-brew tap varenc/ffmpeg
-brew install varenc/ffmpeg/ffmpeg --with-fdk-aac
+brew tap homebrew-ffmpeg/ffmpeg
+brew install homebrew-ffmpeg/ffmpeg/ffmpeg --with-fdk-aac
 ```
 
 ### Other Platforms
