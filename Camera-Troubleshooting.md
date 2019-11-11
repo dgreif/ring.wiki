@@ -42,8 +42,5 @@ If you remove a camera from HomeKit for some reason (such as live stream trouble
 5. Start homebridge
 6. Re-add the cameras like you did the first time around
 
-## iOS 13 beta
-If you are on iOS 13 beta, it is recommended that you update your HomeKit hub (Apple TV/iPad) to iOS 13 beta as well.  This ensures that HomeKit behaves the same between all of your devices, and eliminates certain issues like snapshots not working.
-
 ## Known Live Stream Issues
 * Sound does not work - This is a codec issue between Ring and HomeKit.  It _may_ be possible to get it working, we just need to find a codec and configuration that is compatible between the two.  I would appreciate help from anyone who has a good understanding of codecs and SDP.
