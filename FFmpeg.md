@@ -9,10 +9,6 @@ Once you have `ffmpeg` with `libfdk_aac` installed on your homebridge server, yo
 ### Debian Linux (NOOBS/HOOBS/Raspbian on raspberry pi)
 These instructions are borrowed from https://github.com/KhaosT/homebridge-camera-ffmpeg/wiki/Raspberry-PI
 
-Easy Install
-```
-wget -q -O - https://raw.githubusercontent.com/donavanbecker/ring/master/ring-ffmpeg.sh | sudo bash -
-```
 
 ```
 # install build tools
