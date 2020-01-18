@@ -12,3 +12,4 @@ The main change from v3 to v4 is simply the package names.  The original package
 ## Upgrading the API
 `@dgreif/ring-alarm` has been moved to `ring-client-api`.  Update your dependencies and `require`/`import` statements to use the new package.  All other aspects of the api remain unchanged.
 
+Delete?
