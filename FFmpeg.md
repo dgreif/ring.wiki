@@ -127,8 +127,11 @@ sudo make install
 ```
 
 ### MacOS
-From https://stackoverflow.com/questions/55092608/enabling-libfdk-aac-in-ffmpeg-installed-with-homebrew
-
+First install [HomeBrew](https://brew.sh/)
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+Then install [homebrew-ffmpeg](https://github.com/homebrew-ffmpeg/homebrew-ffmpeg)
 ```
 brew tap homebrew-ffmpeg/ffmpeg
 brew install homebrew-ffmpeg/ffmpeg/ffmpeg --with-fdk-aac
