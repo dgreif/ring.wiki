@@ -28,11 +28,11 @@ curl -Lfs https://github.com/oznu/ffmpeg-for-homebridge/releases/download/v0.0.1
 
 Install `ffmpeg.exe` from [ffmpeg-for-homebridge](https://github.com/oznu/ffmpeg-for-homebridge), found on the [releases page](https://github.com/oznu/ffmpeg-for-homebridge/releases/latest).
 
-### Docker-Homebridge
+### Docker-Homebridge:
 
 ffmpeg, with libfdk-aac audio support is included in this [image](https://github.com/oznu/docker-homebridge).
 
-### Other Platforms
+### Other Platforms:
 
 If you are running homebridge on a different platform, you will need to research how to build ffmpeg.  The most important part is that you include `--enable-libfdk-aac` when building `ffmpeg` to enable the `libfdk_aac` codec.
 
