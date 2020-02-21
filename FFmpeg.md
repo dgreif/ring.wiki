@@ -26,7 +26,7 @@ curl -Lfs https://github.com/oznu/ffmpeg-for-homebridge/releases/download/v0.0.1
 
 ### Windows:
 
-Download the `ffmpeg.exe` file from the [releases page](https://github.com/oznu/ffmpeg-for-homebridge/releases/latest).
+Download the `ffmpeg.exe` file from the [ffmpeg-for-homebridge releases page](https://github.com/oznu/ffmpeg-for-homebridge/releases/latest).
 
 ### Docker-Homebridge
 
