@@ -27,7 +27,7 @@ A proper live stream should look like this:
 
 If you do not see `Preparing Live Stream` logged at all, then HomeKit/homebridge are not properly relaying the live stream request to the `homebridge-ring` plugin.  Follow the troubleshooting steps above (particularly rebooting all your devices) which normally fix this issue.
 
-If you see no `Waiting for stream data` or if it's shown only after the video stream already timed out on your phone, then make sure your homebridge host is able to dispatch DNS requests (UDP port 53) to public internet, resolving names using local network DNS is not enough.
+If you do not see `Waiting for stream data` or if it's shown only after the video stream already timed out on your phone, then make sure your homebridge host is able to dispatch DNS requests (UDP port 53) to the public internet.  Resolving names using local network DNS is not sufficient.
 
 If you see `Failed to retrieve public ip address`, then your IP address is not externally discoverable with any of the methods that we currently use to get your external IP address.  This is likely something odd that your ISP is doing and not an issue that we can fix with the plugin.
 
