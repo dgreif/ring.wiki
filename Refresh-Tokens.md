@@ -11,3 +11,8 @@ Ring now requires the use of Two-Factor Auth (2fa) for all accounts.  If you hav
 After entering your information, you will see a `refreshToken` in the output.  Copy the token and open up your config file for homebridge or whatever platform is using `ring-client-api`.  Remove your `email` and `password` values as these will no longer be used, and add `"refreshToken": "TOKEN FROM COMMAND ABOVE"`.  Restart your home automation app (homebridge, etc.) and Ring should authenticate successfully.
 
 **Note:** Your `refreshToken` is just as valuable as an email/password so treat it with the same care you would a password. It can also be used for accounts that _do not_ have 2fa enabled if you don't want your email/password in plain text in a config file.
+
+### Refresh Token Expiration
+Ring has updated their refresh tokens so that they expire within a couple minutes of when they are used for the first time.  This means that you basically only get to use a refresh token _once_, and need to keep the new refresh token that comes with the response. 
+
+For libraries that use `ring-client-api`, you can subscribe to `api.onRefreshTokenUpdated` to get the new refresh token each time a new one is created.  This new refresh token should be stored wherever your library stores its configuration.  See TODO for an example.  If you are a user of `homebridge-ring`, this is done automatically for you, and your `config.json` will always be up-to-date with the last available refresh token.
