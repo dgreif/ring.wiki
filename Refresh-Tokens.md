@@ -1,5 +1,9 @@
 Ring now requires the use of Two-Factor Auth (2fa) for all accounts.  If you have not turned on text-based 2fa, you will receive a verification code via email instead.  For automation purposes (like `homebridge-ring` and `ring-client-api`) we need a special `refreshToken` that can be used long-term with 2fa turned on.  A `refreshToken` allows us to bypass email/password/2fa altogether.  To get a `refreshToken`, run one of the following commands on any computer with `node` installed:
 
+#### The Easy Route
+
+* Install [`homebridge-config-ui-x`](https://www.npmjs.com/package/homebridge-config-ui-x), which will give you a UI through which you can enter your Ring credentials to get logged in.  No command line required ✨
+
 #### If you have `homebridge-ring` installed globally
 
 * Simply run `ring-auth-cli` from a terminal.  It should be available globally via your npm bin directory.
