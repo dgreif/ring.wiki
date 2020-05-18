@@ -1,10 +1,8 @@
 ## Homebridge Audio Support
 
-To use audio with the homebridge-ring plugin, you must have `ffmpeg` installed with the `libfdk_aac` library.  Find your operating system below and run the suggested commands.
+To use audio with the `homebridge-ring` plugin, you must have `ffmpeg` installed with the `libfdk_aac` library.  Starting in version `7.2.0`, a pre-built copy of ffmpeg is automatically installed with `homebridge-ring`.  This is made possible by using the [`ffmpeg-for-homebridge`](https://www.npmjs.com/package/ffmpeg-for-homebridge) node module, which supports _most_ environments out of the box, but not all.  See https://www.npmjs.com/package/ffmpeg-for-homebridge#supported-platforms for the full list of supported platforms.   If your operating system is not supported by `ffmpeg-for-homebridge`, or if you prefer to build ffmpeg on your own, find your operating system below and run the suggested commands.  
 
-Once you have `ffmpeg` with `libfdk_aac` installed on your homebridge server, you should immediately be able to receive audio in your camera streams.  There are a few known issues at this point:
- * Audio takes a few seconds to start after video stream appears - this lag time is due to `ffmpeg` taking some time to start up.  I _might_ be able to reduce this delay in the future, but no promises.
- * No two-way audio yet
+Once you have `ffmpeg` with `libfdk_aac` installed on your homebridge server, you can set the `ffmpegPath` in your config to point to your new binary.  Once that is done, you should be able to receive audio in your camera streams. 
 
 ### Raspbian Linux:
 
