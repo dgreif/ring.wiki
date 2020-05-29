@@ -1,6 +1,6 @@
 ## Homebridge Live Stream Support
 
-To use camera live streams with the `homebridge-ring` plugin, you must have `ffmpeg` installed.  If you want audio as well, then your ffmpeg binaries must also be built with the `libfdk_aac` library.  Starting in version `7.2.0`, a pre-built copy of ffmpeg is automatically installed with `homebridge-ring`.  This is made possible by using the [`ffmpeg-for-homebridge`](https://www.npmjs.com/package/ffmpeg-for-homebridge) node module, which supports _most_ environments out of the box, but not all.  See https://www.npmjs.com/package/ffmpeg-for-homebridge#supported-platforms for the full list of supported platforms. 
+To use camera live streams with the `ring-client` or `homebridge-ring`, you must have `ffmpeg` installed.  If you want audio as well, then your ffmpeg binaries must also be built with the `libfdk_aac` library.  Starting in version `7.2.0`, a pre-built copy of ffmpeg is automatically installed with `ring-client` and `homebridge-ring`.  This is made possible by using the [`ffmpeg-for-homebridge`](https://www.npmjs.com/package/ffmpeg-for-homebridge) node module, which supports _most_ environments out of the box, but not all.  See https://www.npmjs.com/package/ffmpeg-for-homebridge#supported-platforms for the full list of supported platforms. 
 
 ### Other Platforms:
 
