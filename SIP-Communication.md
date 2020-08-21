@@ -213,7 +213,7 @@ Content-Length: 0
 
 ## Play Indefinitely INFO message (From Client)
 
-Following the `ACK`, the client also sends two `INFO` commands.  The first is a DTMF tone, which tells the server to play indefinitely.  If you do not send this `INFO`, then your video/audio stream will stop after about 30 seconds.
+Following the `ACK`, the client also sends two `INFO` commands.  The first is a DTMF (2) tone, which tells the server to play indefinitely.  If you do not send this `INFO`, then your video/audio stream will stop after about 60 seconds.
 
 ```
 INFO sip:5tk8no6085r2o-206709t1q3rabq-1s03@34.223.31.77:15064;transport=tls SIP/2.0
@@ -313,6 +313,29 @@ To: <sip:e04f43a2ed59@ring.com>;tag=44l1nRmW2
 Call-ID: ooCSwGwQW5
 CSeq: 20145868 MESSAGE
 Content-Length: 0
+```
+
+
+## Activate Speaker INFO message (From Client)
+
+If you want to send 2-way audio and have it play out the speaker, you will want to send an additional DTMF (1) tone to the server when you are ready to start streaming the audio.  While this doesn't appear to be necessary on most Ring cameras, some newer models require this DTMF tone to activate the speaker.  See https://github.com/dgreif/ring/issues/431 where a `cocoa_doorbell` had issues when the tone wasn't sent.
+
+```
+INFO sip:5tk8no6085r2o-206709t1q3rabq-1s03@34.223.31.77:15064;transport=tls SIP/2.0
+Via: SIP/2.0/TLS 10.0.8.1:58625;branch=z9hG4bK.tib2pchgW;rport
+From: <sip:e04f43a2ed59@ring.com>;tag=44l1nRmW2
+To: "FS Doorbot" <sip:5tf2f2s0rbtdj-20d14fl6n65t0o-0u03@34.221.174.202>;tag=40FtNKSyZgNva
+CSeq: 21 INFO
+Call-ID: ooCSwGwQW5
+Max-Forwards: 70
+Content-Length: 24
+Content-Type: application/dtmf-relay
+X-Ding: 6832268227502460248
+X-Authorization:
+User-Agent: Android/3.23.0 (belle-sip/1.6.3)
+
+Signal=1
+Duration=250
 ```
 
 ## Terminating BYE (From Client or Server)
