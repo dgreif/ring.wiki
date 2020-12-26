@@ -27,6 +27,8 @@ A proper live stream should look like this:
 
 If you do not see `Preparing Live Stream` logged at all, then HomeKit/homebridge are not properly relaying the live stream request to the `homebridge-ring` plugin.  Follow the troubleshooting steps above (particularly rebooting all your devices) which normally fix this issue.
 
+You may also see logs like `Ding **** is expired (480). Fetching a new ding and trying video stream again`.  These are normal and occur when you try to stream shortly after starting another live stream.  In these cases, it may take slightly longer for your stream to start, but it should not cause any other issues.
+
 ## Live Stream Quality
 If your live streams are working, but the quality is not fantastic, then it is probably a network related issue in your setup.  Here are all the network hops that the video/audio stream go through to get to your phone:
 
