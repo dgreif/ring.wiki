@@ -44,10 +44,10 @@ Camera -> Router => Ring Servers => Router -> Homebridge Server -> Router -> Hom
 Where `->` indicates a LAN connection and `=>` indicates an internet connection.  As you can see, there are a lot of connections, and if any one of those connections is slow, your streaming video will be slow.  The `homebridge-ring` plugin does not alter the video stream in any way, so there is nothing that can be done to improve the video stream performance other than optimizing every one of those connections. 
 
 ## Streams only work at home, but not on LTE
-Some users experience issues where live streams work when they are on their home network, but not on LTE.  This typically indicates a communication issue between your homebridge server and you Home Hub.  Make sure these two devices can openly communicate on your home network.  If not, HomeKit has no way to relay the video stream to the outside world.  You may still get snapshots and other features to work, but not live streaming.
+Some users experience issues where live streams work when they are on their home network, but not on LTE.  This typically indicates a communication issue between your homebridge server and you Home Hub.  Make sure these two devices can openly communicate on your home network.  If not, HomeKit has no way to relay the video stream to the outside world.  You may still get snapshots and other features to work, but not live streaming.  This can also occur if you have your home network routed through a VPN, which may block the video traffic.
 
 ## Streams work on LTE, but not at home
-Make sure your phone is on the same network as your homebridge server when trying to stream at home.
+Make sure your phone is on the same network as your homebridge server when trying to stream at home. This can also occur if you have your phone connected to a VPN, which may block the video traffic.
 
 ## Snapshot Issues
 Please see https://github.com/dgreif/ring/wiki/Snapshot-Limitations to understand the limitations of snapshots.
