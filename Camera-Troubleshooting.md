@@ -1,5 +1,11 @@
 **Live streaming may not work for all users**.  I have done all that I can to make it reliable, but ultimately you should use the Ring app if you want the best experience possible.  If you are having live streaming issues, please help yourself to the troubleshooting info below, but do not open an issue or request help as I won't be able to provide any beyond what you find here.  In general, live streaming issues are typically related to your unique network setup, and are not something I can help you debug.
 
+## Common Problems
+* Home network or Phone on VPN
+* Homebridge server and Home Hubs on different networks
+* Need to reboot devices
+* Ring end-to-end encryption enabled (this is not supported by this plugin)
+
 ## Live Stream Troubleshooting
 
 Live streams in the `homebridge-ring` plugin work out of the box for most users, but sometimes require some troubleshooting.  The requests and data for the live streams flow through many network devices along their path to screen so problems can pop up anywhere along the way.  If you are having issues with your live streams, please follow these steps.  You can try live streaming after each step to see if your issue has been fixed.
