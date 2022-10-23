@@ -13,7 +13,7 @@ Live streams in the `homebridge-ring` plugin work out of the box for most users,
 1. Make sure you are on the latest version of the `homebridge-ring` plugin
 1. Restart the following devices
     * Your phone/tablet/mac that you are trying to view the live stream on
-    * Your hombridge server (raspberry pi, etc)
+    * Your homebridge server (raspberry pi, etc)
     * Your HomeKit Home hub.  This is an Apple TV, iPad or HomePod that your HomeKit data passes through to get from your network to the cloud.
 1. Ensure that your homebridge server and your HomeKit hub are on the same network.  
 1. Remove the camera from HomeKit via the Home app, then add it back.  If you don't see the camera as an option to add back, follow the [steps below](https://github.com/dgreif/ring/wiki/Camera-Troubleshooting#cannot-add-camera-from-home).
