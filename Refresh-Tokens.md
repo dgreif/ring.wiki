@@ -4,11 +4,7 @@ Ring now requires the use of Two-Factor Auth (2fa) for all accounts.  If you hav
 
 * Install [`homebridge-config-ui-x`](https://www.npmjs.com/package/homebridge-config-ui-x), which will give you a UI through which you can enter your Ring credentials to get logged in.  No command line required ✨
 
-#### If you have `homebridge-ring` installed globally
-
-* Simply run `ring-auth-cli` from a terminal.  It should be available globally via your npm bin directory.
-
-#### If you _do not_ have `homebridge-ring` installed globally
+#### Manually run the cli tool
 
 * `npx -p ring-client-api ring-auth-cli`
 
