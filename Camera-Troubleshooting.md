@@ -1,7 +1,7 @@
 **Live streaming may not work for all users**.  I have done all that I can to make it reliable, but ultimately you should use the Ring app if you want the best experience possible.  If you are having live streaming issues, please help yourself to the troubleshooting info below, but do not open an issue or request help as I won't be able to provide any beyond what you find here.  In general, live streaming issues are typically related to your unique network setup, and are not something I can help you debug.
 
 ## Common Problems
-* `negotiate codecs failed` - HEVC codec is being used
+* `negotiate codecs failed` - [HEVC codec is being used](#hevc-code---legacy-video-mode)
 * Home network or Phone on VPN
 * Homebridge server and Home Hubs on different networks
 * Need to reboot devices
