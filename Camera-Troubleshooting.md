@@ -11,7 +11,7 @@
 
 Ring recently added a new streaming coded called HEVC. This mode is not compatible with `homebridge-ring` and other libraries which use `ring-client-api`. The most common symptom of this problem is logs such as `negotiate codecs failed`.
 
-Luckily, Ring provides an easy solution for this issue - [enable Legacy Video Mode](https://support.ring.com/hc/en-us/articles/4417503172116-Legacy-Video-Mode-) for each camera which is experiencing issues with codec negotiation. Once this setting is turned on, streaming should work again immediately.
+See the [Streaming Legacy Mode Wiki](https://github.com/dgreif/ring/wiki/Streaming-Legacy-Mode) for more info
 
 ## Live Stream Troubleshooting
 
