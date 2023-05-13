@@ -14,6 +14,7 @@ If you are not receiving these events, or they are only working sporadically, th
   * `homebridge-ring`
   * `ring-client-api`
   * `ring-mqtt-addon`
+  * `Device name not found`
 * Once you have removed all of the _extra_ devices, you will need to create a new refresh token. See [this article](https://github.com/dgreif/ring/wiki/Refresh-Tokens) for details
 * Restart your homebridge server or whatever software is using this library
 * Notifications should now be working 🤞 🚀 
