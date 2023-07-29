@@ -8,6 +8,7 @@ If you are not receiving these events, or they are only working sporadically, th
 
 ## Steps to fix notifications
 
+* Ensure you are on the latest version of the `homebridge-ring` or `ring-mqtt`
 * In the official Ring App, go to the `Control Center`. This can be reached from the main menu, under the Account section. See [this article](https://support.ring.com/hc/en-us/articles/360038142272-Ring-Control-Center-Information) if you are having trouble finding it
 * Click on `Authorized Client Devices`
 * You will now see a list of authorized devices on your account. You can either click `Remove All Devices` (see details [below](#removing-all-devices)), or remove the individual devices associated with this library. The devices created by this library will be listed as `android` devices, with names like:
