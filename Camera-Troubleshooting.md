@@ -13,6 +13,8 @@ Ring recently added a new streaming coded called HEVC. This mode is not compatib
 
 See the [Streaming Legacy Mode Wiki](https://github.com/dgreif/ring/wiki/Streaming-Legacy-Mode) for more info
 
+NOTE: v12+ should be able to stream from HEVC-enabled cameras without legacy mode. If you are running into this issue, please upgrade to the latest version.
+
 ## Live Stream Troubleshooting
 
 Live streams in the `homebridge-ring` plugin work out of the box for most users, but sometimes require some troubleshooting.  The requests and data for the live streams flow through many network devices along their path to screen so problems can pop up anywhere along the way.  If you are having issues with your live streams, please follow these steps.  You can try live streaming after each step to see if your issue has been fixed.
