@@ -62,7 +62,12 @@ Where `->` indicates a LAN connection and `=>` indicates an internet connection.
 Some users experience issues where live streams work when they are on their home network, but not on LTE.  This typically indicates a communication issue between your homebridge server and you Home Hub.  Make sure these two devices can openly communicate on your home network.  If not, HomeKit has no way to relay the video stream to the outside world.  You may still get snapshots and other features to work, but not live streaming.  This can also occur if you have your home network routed through a VPN, which may block the video traffic.
 
 ## Streams work on LTE, but not at home
-Make sure your phone is on the same network as your homebridge server when trying to stream at home. This can also occur if you have your phone connected to a VPN, which may block the video traffic.
+If streaming works over LTE, but not over the local network, this is almost certainly related to a local network configuration issue.  Check the following items carefully:
+* Make sure the phone/device being used is connected to the same network as the Homebridge server
+* Make sure no VPN or other "privacy" apps are in use on the phone/device or the local network as these can interfere with streaming
+* If Homebridge is running on a device with mulitple network adapters, this can cause issues with local streaming and generally requires manual configuration:
+  * If the network adapters are connected to different subnets, make sure to configure Homebridge to listen only on the interface connected to the network your phone/device is using.  Using Ciao for mDNS instead of the default mDNS advertiser may also be more reliable.  See the [Homebridge Wiki](https://github.com/homebridge/homebridge/wiki/mDNS-Options#how-to-select-advertised-network-interfaces) for more details.    
+  * If the network adapters are connected to the same subnet/network, for example a Raspberry Pi with both the ethernet and wireless adapters connected to the same home network, this is not a supported configuration as it's not possible to prioritize outbound traffic on the local network to a specific interface, only for traffic routed to other networks.  Because of this, Linux will pick an interface at random to act as the source of the RTP traffic and, if it isn't the interface device expects, the RTP packets will be ignored.  Verify that only one adapter is connected to the same network. 
 
 ## Snapshot Issues
 Please see https://github.com/dgreif/ring/wiki/Snapshot-Limitations to understand the limitations of snapshots.
