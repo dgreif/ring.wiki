@@ -1,19 +1,11 @@
 **Live streaming may not work for all users**.  I have done all that I can to make it reliable, but ultimately you should use the Ring app if you want the best experience possible.  If you are having live streaming issues, please help yourself to the troubleshooting info below, but do not open an issue or request help as I won't be able to provide any beyond what you find here.  In general, live streaming issues are typically related to your unique network setup, and are not something I can help you debug.
 
 ## Common Problems
-* `negotiate codecs failed` - [HEVC codec is being used](#hevc-code---legacy-video-mode)
+
 * Home network or Phone on VPN
 * Homebridge server and Home Hubs on different networks
 * Need to reboot devices
 * Ring end-to-end encryption enabled (this is not supported by this plugin)
-
-## HEVC Code - Legacy Video Mode
-
-Ring recently added a new streaming coded called HEVC. This mode is not compatible with `homebridge-ring` and other libraries which use `ring-client-api`. The most common symptom of this problem is logs such as `negotiate codecs failed`.
-
-See the [Streaming Legacy Mode Wiki](https://github.com/dgreif/ring/wiki/Streaming-Legacy-Mode) for more info
-
-NOTE: v12+ should be able to stream from HEVC-enabled cameras without legacy mode. If you are running into this issue, please upgrade to the latest version.
 
 ## Live Stream Troubleshooting
 
