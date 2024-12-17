@@ -1,12 +1,15 @@
-This library leverages Push Notifications to receive real-time events from Ring. Some example events that use Push Notifications:
+This library leverages push notifications to receive real-time events from Ring. Some example events that use Push Notifications:
 
 * Doorbell button pressed (aka `ding`)
-* Motion detected
+* Camera motion detected
 * Intercom button pressed
 
 If you are not receiving these events, or they are only working sporadically, the steps below should help.
 
-## Steps to fix notifications
+## Notifications never worked -- Verify connectivity
+Push notifications are delivered via the Firebase Cloud Messaging (FCM) platform.  To receive messages this package must register with the service as a device, acquire credentials, and establish a connection to mtalk.google.com on TCP port 8554 and this connection must be maintained continuously.  Please make sure nothing is blocking access to this port, including things like DNS Ad-blockers, firewall IDS/IPS services, or any firewall rules.  FCM is a highly distributed service and we have also seen cases where various DNS configurations (for example use of DNS over HTTPS) has broken DNS based load balancing and returned FCM servers in incorrect regions which will cause connections to be refused.  Please validate that mtalk.google.com resolves to a valid, regional address.
+
+## Notification were working, but stopped -- Force re-registration of push token with Ring
 
 * Ensure you are on the latest version of the `homebridge-ring` or `ring-mqtt`
 * Stop the plugin or addon so that there are no active connections to Ring
