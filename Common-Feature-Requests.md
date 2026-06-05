@@ -14,6 +14,8 @@ Many Ring cameras also do not behave like always-on cameras. Battery devices, ne
 
 We understand why users want this, but the maintenance and support cost is too high for this project right now.
 
+If HKSV is a priority for your use case, take a look at [Scrypted](https://github.com/koush/scrypted). It has a Ring integration and proper HomeKit Secure Video support, and it is built specifically around a video processing pipeline.
+
 ## Ring Intercom audio, video, and call handling
 
 Ring Intercom support is intentionally limited.
@@ -34,7 +36,7 @@ This project does not plan to become a general RTSP server, DVR, or video proces
 
 `ring-client-api` and `homebridge-ring` focus on exposing Ring devices to JavaScript and HomeKit. Building and supporting a stable recording or restreaming pipeline means owning FFmpeg options, codec compatibility, buffering, network behavior, file output, and client compatibility. That is a much larger scope than this project is trying to cover.
 
-If your goal is a dedicated video pipeline, projects like Scrypted or ring-mqtt may be a better fit.
+If your goal is a dedicated video pipeline, [Scrypted](https://github.com/koush/scrypted) or [ring-mqtt](https://github.com/tsightler/ring-mqtt) may be a better fit.
 
 ## Video aspect ratio, transcoding, and quality changes
 
